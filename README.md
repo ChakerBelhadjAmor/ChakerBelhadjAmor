@@ -11,10 +11,6 @@
 
 ### I'm a final-year software engineering student at ENICarthage, looking for a 6-month PFE in DevSecOps and cloud infrastructure.
 
-<a href="assets/intro.mp4"><img src="assets/intro-poster.jpg" width="100%" alt="Watch the animated film: one change travels my pipeline, from security scans to deployment and monitoring" /></a>
-
-<sub>▶ My kind of work in under a minute, drawn and scored in code. It combines pieces from several projects.</sub>
-
 - **Infrastructure:** I provision AWS, networking included, with Terraform and configure it with Ansible.
 - **Pipelines:** I build CI/CD pipelines that run security scans.
 - **Capture The Flag:** I compete in CTF challenges to keep my security instincts sharp.
@@ -22,9 +18,14 @@
 
 **Certifications**
 
-| Cloud Practitioner | AI Practitioner | Linux Essentials | CCNA |
-| :---: | :---: | :---: | :---: |
-| AWS | AWS | | Cisco |
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="assets/badges/aws-cloud-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner" /></td>
+    <td align="center" width="25%"><img src="assets/badges/aws-ai-practitioner.png" width="150" alt="AWS Certified AI Practitioner" /></td>
+    <td align="center" width="25%"><img src="assets/badges/linux-essentials.png" width="150" alt="LPI Linux Essentials" /></td>
+    <td align="center" width="25%"><img src="assets/badges/ccna.png" width="150" alt="Cisco Certified Network Associate (CCNA)" /></td>
+  </tr>
+</table>
 
 <img src="assets/h-skills.svg" width="100%" alt="Tech stack" />
 
