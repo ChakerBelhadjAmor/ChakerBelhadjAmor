@@ -58,10 +58,6 @@
 
 `Next.js` `Node.js` `Express.js` `PostgreSQL` `Tailwind CSS` `Docker`
 
-<img src="assets/h-education.svg" width="100%" alt="Education" />
-
-<img src="assets/education.svg" width="100%" alt="Baccalaureate in Mathematics, Mahmoud Messadi High School (2022). Pre-engineering, IPEIN (2022–24). Software Engineering, ENICarthage (2024–now, final year)." />
-
 <img src="assets/h-projects.svg" width="100%" alt="Projects" />
 
 ### [Kiwi TCMS on AWS](https://github.com/ChakerBelhadjAmor/Kiwi_Deployment_On_AWS)
